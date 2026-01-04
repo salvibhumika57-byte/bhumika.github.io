@@ -1,0 +1,401 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+
+h1 {
+    background-color: #8b0000;
+    color: white;
+    padding: 20px 0;
+    font-size: 32px;
+}
+h2{
+    text-align: left;
+    margin: 25px;
+    padding-top: 50px;
+    padding-left: 30px;
+    font-size: 35px;
+    color: #680303;
+}
+nav{
+    background-color:#980101 ;
+    padding: 10px;
+
+}
+
+nav ul{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+nav ul li {
+    list-style: none;
+    display: flex;
+    padding: 15px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #f4c430;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;            
+    justify-content: center;    
+    gap: 40px;                  
+    padding: 40px;
+}
+
+
+.one {
+    background-color: white;
+    width: 260px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.one:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.25);
+}
+
+.one img {
+    width: 100%;
+    height: 200px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+
+.one h3 {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #222;
+    text-transform: capitalize;
+}
+
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+}
+
+
+.menu-card {
+    display: flex;                     
+    width: 45%;                        
+    max-width: 1000px;
+    height: 250px;
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+
+.menu-card img {
+    width: 45%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+
+.menu-card:hover img {
+    transform: scale(1.08);
+}
+
+
+.menu-content {
+    padding: 15px;
+    width: 55%;
+}
+
+.menu-content h3 {
+    margin-bottom: 8px;
+}
+
+.menu-content p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.origin {
+    font-style: italic;
+    color: #777;
+}
+.container p {
+    max-width: 600px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.container ul li {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+
+
+.price {
+    display: inline-block;
+    margin-top: 10px;
+    background: #ff9800;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .menu-card {
+        width: 90%;
+        flex-direction: column;     
+    }
+
+    .menu-card img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .menu-content {
+        width: 100%;
+    }
+}
+button{
+    background-color: #ff9800;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    border: none;
+    display: inline-block;
+}
+
+
+footer {
+    background-color: #8b0000;
+    color: #ffffff;
+    padding: 25px 10px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+footer p {
+    margin: 6px 0;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+footer p:first-child {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+footer p:last-child {
+    color: #f4c430;
+}
+.page-header{
+    background:linear-gradient( to right,#8b0000, #8b0000 );
+    color: white;
+    text-align: center;
+    padding: 40px 40px;
+}
+.page-header h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+.page-header p{
+    opacity:0.9;
+    font-size: 16px;
+}
+.about-section{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+.about-card{
+    background-color: white;
+    width:800px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    text-align: center;
+}
+.about-card:hover{
+    transform: translateY(-8px);
+}
+.about-card h2{
+    color: #8b0000;
+    margin-bottom: 15px;
+}
+.about-card p{
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.contact-section{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+.contact-card{
+    background-color: white;
+    width:800px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    text-align: center;
+}
+.contact-card:hover{
+    transform: translateY(-8px);
+}
+.contact-card h2{
+    color: #8b0000;
+    margin-bottom: 15px;
+}
+
+.contact-card input,
+.contact-card textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+}
+.contact-card button{
+    background-color: #8b0000;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.contact-card button:hover{
+    background-color: #a80303;
+}
+.contact-left {
+  padding: 40px;
+}
+
+.contact-left h2 {
+  color: #8b0000;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.info-box {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.info-box i {
+  font-size: 22px;
+  color: #8b0000;
+  margin-right: 15px;
+  margin-top: 5px;
+}
+
+.info-box h4 {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.info-box p {
+  margin: 3px 0 0;
+  color: #666;
+}
+
+.services {
+  padding: 60px 40px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.services h2 {
+  color: #8b0000;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.service-card {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card span {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  color: #8b0000;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #555;
+  font-size: 14px;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
